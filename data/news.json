@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-05T03:00:06.850Z",
+  "updatedAt": "2026-12-06T02:38:47.978Z",
   "policy": "free-rss-title-url-only",
   "fetchStatus": "success",
   "items": [
+    {
+      "title": "建設や医療にAI重点導入 政府案",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Q01IbGdyS3l6MTFtSW10YXliX0s3amxhblFDY3R0akpoQnJlaXdGT3VlblFqV0Q2TTdQOVQ3UTY3ZGFlSmJYa0NiXzcyRWpQ?oc=5",
+      "category": "ai",
+      "source": "Google News",
+      "publishedAt": "2026-12-06T00:17:04.000Z"
+    },
+    {
+      "title": "生成AIパイロットの枠を超えて規模を拡大するためのステップ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXhFLXo2cUcxXzZ5ak41cGlzYml2VXlCYUVlcFRPR2U0dDNiQ3hMempXOVJ4My1xdkplX1BoWkxmTTR0UGtTMmNvLVd1bEVudmJKWDVRU3VPZDcwRTFQNGFHRXdHb1VsU3h2M2MxR003NkE0LWI1VVN1RmpMVllTbkk3SDhIYXE0ZFg1RGoxSUFMaEtGRm5WZ3hxenk?oc=5",
+      "category": "ai",
+      "source": "Google News",
+      "publishedAt": "2026-12-06T01:13:28.000Z"
+    },
     {
       "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6cGNWRUZwOE8xeHl4NnFKX0dKSFpaWEFTcVRwOEJ2ejU4MWNCejRqakc2RnBvSngxOWNmLXZaYXA4MldLUHoxeDhwRl9NdTl6dWNad3ZwWXN2YlZfR2E0?oc=5",
@@ -11,25 +25,18 @@
       "publishedAt": "2026-12-04T05:08:48.000Z"
     },
     {
-      "title": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82RzVOYXFOZGE5RkhaaXFxSngwQ3dBd3NFbzIwaHVaLXg1YXRYNGpmNElaUDFCQTZ4YjZ3U3FfSzIydEhFNHUxWVlGaXpqcDhBb3NPdDZibjJLczdiU1U1WnVqbkIycHF2ejd0LVUwVl90VWpyejlhYU56SEVhM2M?oc=5",
+      "title": "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1FQeWpzcENpWDVEbEZDckJmdnNRa19KQjIwLVV6ZWdGNXNDZVRqdzVLV2RkcmlrSUZzWkJESWpCME9fNnVjVWdjLWNVSTZuX3NTTGs0SUwwX0l0RkNQMmZINGV4Ymc?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-04T22:01:54.000Z"
+      "publishedAt": "2026-12-06T00:00:00.000Z"
     },
     {
-      "title": "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV1UyRHVtT2ZpalhBUHI4OGY2ZWltejB3aDNpWHFzVHdLaG9YZjFuQWdiYTB1YmlvZWFiYjNYZU8zcVR2dFo0NU1QSG5IaUhfZlREaXlXRHZ5bkd1dW13eUVXT1Q3MHZT?oc=5",
+      "title": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUpLdk5xRGdIRFlqcEhrS1BOX3NOQ3N6dDRmM2xxbVBDeGVNakpobUhlbFdTNEtSSVZPeGNONWI2ckNCY1ZEbVA4bVlZSV93eTVtVDJwRjlZcHFCbFYyQ2pYSHA4S0ZKM0R6ZGZyeEk5dE8xWFI4aUJPb0tMWHlXMFlUWG00UGx6?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-05T01:36:13.000Z"
-    },
-    {
-      "title": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道（ロイター）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wVE9TWkZOMGxqRU9kRklWMm12U3YyUTlWdUhyblFPRUZGdGpWdms3blZyR0NuMmNubnQ3R0lGNmRva1ZWVl9taC1lVndfWGhwRWljUDdxVDNvV0UzVWpZRnd5Ujdha3BiQjV6RFdieUNfZm9OUFJ0NXZTa2ppdDA?oc=5",
-      "category": "ai",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T22:23:46.000Z"
+      "publishedAt": "2026-12-05T23:00:00.000Z"
     },
     {
       "title": "「AI利活用・マッチングセミナー」を開催いたします！",
@@ -39,6 +46,13 @@
       "publishedAt": "2026-11-30T08:00:00.000Z"
     },
     {
+      "title": "YouTube、AI生成曲をサブスクの収益分配から除外",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Tk9MTVEwRXdlZ05WV2pFZnk4dk04dEVFSHJ2M2ZGYUtNcDlYc19Ea2R1WGVGWGZ0RjNkM29JY2VZa3h4QzRwS1ZfQXh2d3dYN1E?oc=5",
+      "category": "ai",
+      "source": "Google News",
+      "publishedAt": "2026-12-06T00:50:00.000Z"
+    },
+    {
       "title": "Sakana AIアプリをリリースしました",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WQ1Y4WmN4b3AzZHJkODMzZ0xwdDNuMHlkaE92TWx3WmtVT05MdlFpM2NwWDlpVXppWk9wMHpPLS1IbE9rMl9J?oc=5",
       "category": "ai",
@@ -46,46 +60,53 @@
       "publishedAt": "2026-12-01T15:00:00.000Z"
     },
     {
-      "title": "200年で築いた写真の「真正性」 生成AIの画像あふれ揺らぐ信頼",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VODNLaW5NVzl2OWZheGp4SW1VWGRlVGVtY0JsYTlMTUlXc0U2NEdTb28zU1IzQkluZzRucWwyblQtUFBlQnhLTWcwVE5sYVBSZHpicFhaZlBwdDdPc2ROZDBoVEs0a2c?oc=5",
+      "title": "オープンAIとアンソロピック 「インターネット上の暗号技術に脆弱性」共同発表",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ckdvcC1Xci1kcUlUV051VGlVZG5CcGIxZmJmLUZsR2tVQzhSVnoyU0JhSm5MVHJsd29wUVZ4azlkLUM4TGc2UzhidDZlYVY5TGltZjJVaw?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-05T00:00:00.000Z"
+      "publishedAt": "2026-12-06T00:17:20.000Z"
     },
     {
-      "title": "観想的AIとは何か？ 仏教の智慧でAIに「思いやり」を実装する",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBURE9EaXc1Q3dEZFdIdFotUnJfTE5ORDNUTnNscmw2am9pbTJkMzFERU5oMEtWWlFpSEFwN3RHdlZkTkwtV0Y4QXNVNlowMXdJVWszczlza05iS1hCRjVVTlJxVkc5Q1h0QkE?oc=5",
+      "title": "【チャンピオンズC】AI予想 ムルソー実績舞台で“下克上”",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtU19LX1VWcTdNVzdLa1BqaWRIVmZIYW9IYWZmREE0UjJpQzhkWS1TcU1zT0JjU1pGSFJ3Sk9iRExlbGJFc2pRVkhGR0QwTEdRQXlUTDZDRk9feHdTbHFxcWJaelphLWVIUkE?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-04T22:00:00.000Z"
+      "publishedAt": "2026-12-05T20:30:00.000Z"
     },
     {
-      "title": "参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮！ 今週の製造業ニュース",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xOS1GN2ZGV0Nral96VzM1bjhSTDBjZFhsUml6eTZEbDhfZmVVNHZZa0NMTlRaR1B4Qms0RndqbVpvQkVuazJFd0hEd1NRQi1XUmJhYWF5aGFuLUFGaHVXMXcwY0M3cGhhUXhKNURHOA?oc=5",
+      "title": "AI成功への近道：開発者チームの迅速かつ測定可能な成果",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRVQtOXE0MFluVVFCOWxHSkJoYlZVVTVJQVl6NnMtTFpXTEViY05ETjdpTHR6RHQ2S0pIZ3JibU1jazZuaUZUc2Q5a3BfcWV5QzFyZTVKSDVRX3RGeGctMVVwZUhvX1BVVWVvOVRfaXZZeHVXdDg5TkNrWU9jUFRwcw?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-04T22:00:00.000Z"
+      "publishedAt": "2026-12-06T01:13:35.000Z"
     },
     {
-      "title": "【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcUtYbUhIcEttY1VuUktuMndlbzgxNVRDQmI0d1lUaFM3S25zSlNraWN4ZWpjczhYWl9TTzZET0VTNmtsZi1fa001WVFPVkRFTi1Rc1M3cWg4djY1WWkybg?oc=5",
+      "title": "ユーチューブ、AI生成楽曲を収益対象外に（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85Yk93NUVGSGV3bEZFOFI0MmZrTlVHZ1Z5VnhQNVFUeHZrdDFILXFYZF9Jd0dpRDAtczJYSkNuTjE4SlBrMTQ1bDQtaC1qMWszQ3oyRmpKSEdjOWl3UXptdFJQU19GYVBsQjZFaXlsamdXcEZ2MDlnX2xDZWMzLU0?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-05T02:30:08.000Z"
+      "publishedAt": "2026-12-05T11:52:11.000Z"
     },
     {
-      "title": "NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aeUtTX2NQSHUxSEF3dVFkblBCN29GV0xzT1Nsam01MkRzMUJkOVBQTEZhalNwUUlJcWEyNlNiSjBveUZMTDJGMVIyQlNSSXNMaS1pUlMzdzRUTXltQWFzYW5HSElIS2JZ?oc=5",
+      "title": "AI大手2社 ネットの脆弱性に声明",
+      "url": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
       "category": "ai",
-      "source": "Google News",
-      "publishedAt": "2026-12-05T01:41:14.000Z"
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-06T01:03:24.000Z"
     },
     {
-      "title": "米アンソロピックとオープンＡＩのＡＩ、中国など国家ハッカーに脆弱＝ＦＴ（ロイター）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNjRRUV9OeGVlYXAxVnZkeTBDLWFRVjIyT01BdFFVTkpDNGl0N2JrdUNQbkZqVk5teDVFRDVEVFZ3RllwNkdsOEpSQV9mLXc0OGdmaU05MTU2UXhMT3pTXzd2VDNKbF9jM3pKUi1selVONWtLTUN6WkNoSDdzdzg?oc=5",
+      "title": "建設や医療にAI重点導入 政府案",
+      "url": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
       "category": "ai",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T21:03:24.000Z"
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-06T00:17:04.000Z"
+    },
+    {
+      "title": "歌声のAI模倣検出 YouTube新技術",
+      "url": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
+      "category": "ai",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-05T08:23:51.000Z"
     },
     {
       "title": "企業などパスキー導入 国内120超",
@@ -123,32 +144,18 @@
       "publishedAt": "2026-12-03T12:00:50.000Z"
     },
     {
-      "title": "馬喰町駅事件 AIの画像がSNS拡散",
-      "url": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T10:53:10.000Z"
-    },
-    {
-      "title": "読書記録をSNS投稿 若者に広がる",
-      "url": "https://news.yahoo.co.jp/pickup/6604900?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T03:45:53.000Z"
-    },
-    {
-      "title": "免許証 様式改定かたるメール注意",
-      "url": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T02:52:45.000Z"
-    },
-    {
-      "title": "日本都市ファンド投資法人【8953】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SLXlIcGVaeWRvRTRnNGh1WVBnRkM5Zld1WFFzNXZjdWF5a1YyZWFITVBDT1BSZGJHWWFEMjc3TU14REZYcXN6M0UwRTctMFNXYWc?oc=5",
+      "title": "日経平均株価の指数情報・推移",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-05T00:03:53.000Z"
+      "publishedAt": "2026-12-05T22:23:03.000Z"
+    },
+    {
+      "title": "視る日経！ニュースNEXT▼米国株２３時間取引スタート！「眠らない市場」の行方",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2lvclB5XzQ3bE9KNGw5MzB5Y2dWSnpfMENRUHJWUFphVnhQWm1MN2toQmNWTGVudjgtODAwc2lWc2JjaTVLMk1iU1ZiZ1NCaktRSGtUeGZwS0tITDVDS2VZOVA0TVlhZnUyNjBRdTR0U2FKVUxtakpuRV96VDkxLVRLMTY1NUV0a3J0YUd2LVNLUQ?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-06T01:49:38.000Z"
     },
     {
       "title": "来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！",
@@ -158,46 +165,60 @@
       "publishedAt": "2026-12-04T23:00:00.000Z"
     },
     {
+      "title": "2027年注目の投資信託 フィジカルAI関連銘柄についてプロに聞いた（東京海上アセットマネジメント編）",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8ta3lPU2Z2VFVTd0ZkOXM4QmJ5S0VHTndkemJkS2FOUUxZUjJIa2FtNXB3MlpMQlpTblZtcVpTQVh2cWs0UV9FN0Z4aHdsd2J2ZjdlYzVraExqZTZHVi04U0J5QWZZcjFYa09CTENreFp0Q01fSnI3TkpR?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-04T00:22:02.000Z"
+    },
+    {
+      "title": "債券投資の新潮流 社債市場の活性化で変わる運用",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IeGtxU0FUY2ZqaGJULUZ5UDAyelp1Z05yMG9QenVYZ0YyczNwSGpNRVJwczNJUERCU3N1dWFaeWRQZmFZek9IS0c4b2tGX24yYXpWOG9R?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-05T20:15:00.000Z"
+    },
+    {
+      "title": "2027年の投資環境",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1FjLVp2aVkxei1qX1E4WGhXNUNYT1I0MWJGWHFjeHJ4by00Rk9rQWJuM0s2NUs4a3R4Y19DMDd2bUxyYld3QllueHlSQVJHREViRVZ0c3FQbHpqMlk2QXgtTTFJTi1HMjZDaWFWZVhJX1YxZlUxZm0yVW9jUG5JZ1dySlE4S2ZCTXpSUkF1ZVRDazRsdjdTMzJUTDNpeS05b09jNGkyZDJsVTRwMjlXLTFSNmR0dE0?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-04T01:18:06.000Z"
+    },
+    {
+      "title": "[FT]中国、笛吹けど踊らぬ株式投資",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02UVZLcDd3LWx6SlFPSjNTS2NId09NeFQwR2JoRFlqY1hJYVJPUFdaNjhNNFd3b1c1VHoyQzJselRraGhSM3lHbEdSc3NiZm1SZ0xjTkppa3ZVN0t5dktJNTFjTVVTVnpDSDQ5MQ?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "title": "【投資クイズ】増益でも悪い決算、減益でも良い決算とは？",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00b3ktOWRVUDRVcmNISEVEWDNKUFRXbVV6bUNpSm5rU2EtanNEd3JmaGNkdzRONVl5a2VCNkYwQ0lFcWVtNjRjazNIcm1kWGMtZ1BDVzJCT1pBQQ?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-05T23:00:00.000Z"
+    },
+    {
+      "title": "【再現性ある株式会社とは？】ファンドアナリストと5年で資産1億円を達成した投資家に学ぶ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rQTdrQzgyZGl0alJGOS1jZ3BlUzVvZkQ4alExbldhUTlXOW04c253TEF5TGNxN3hKT2lBbnY1ZUhlVUFtMjU2aVB6THo?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-05T17:21:59.000Z"
+    },
+    {
+      "title": "産業ファンド投資法人【3249】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56YkRwMzdJVGpBX0xyTmFqNHhOWlh1UkpKeXZCQk92d3JEelR4MzVUeFlnM2N5bkJ3TkFaWVZVdGpfdXhGdnIyMC0xN0N5el95cHc?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-05T23:52:05.000Z"
+    },
+    {
       "title": "米国株式23時間取引に関する対応について（2026/12/4更新）",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxObl9hMGRxdEZEcUNBQ05qcjA0SmJKaHoxVk5nbXZTYWhyLW1oQ2x6NF9Nb2ZFLVRyaEMxbkh0NV9nMnB6eURxZGhtM3ZrSEFEZTNmQ2Z4UEk5SkxsVkJxYmVncUtUbGIxcWRaamllYVV3NTl2NURjU0VKZkM4TWZVNURwN250WmZrdlhSX2VMcm94R0tFSDczRzB1N09HaUhJQ3ZQMFdIci1jRWNBenp5Z29wVnp3LTB4ckhWcS1Dd3JtLW52VzMxMUJqUGlyTUdoOU1mM0Q1TXpRSER5MTBHM2JDM2h6OXhIaXR4ZXhVN1BQZVlOTWZ1NjMyODNlNHNnc2pPWGpDdXRBelBpSEVIS3RON0x4djBFMm10Ym9EY09DOTlCRk1ZZGR1R2tpSXlyMUp3bXRXYnZlVXc5NXFzbjBINWF3eE1vUjBsYTVXaTBEZ0xfVmFhOEVPWXdMUUhkbUxVeUppZXUwQ1dSeTN0Xw?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-04T23:43:22.000Z"
-    },
-    {
-      "title": "ＩＮＰＥＸ[1605]の株価・株主優待など。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZmhBN3p2cW9CSVgtVmJHOHdOMGlFbkZEeUdDWndBYzVPeThZNzYwbjdTTHg0aHo5RlpFeG45bDJKMTI2bVVqZGJ6eWlQYWlXaGlHWXpnQXp6UQ?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T23:23:07.000Z"
-    },
-    {
-      "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTEMyWWxuWTI0QVg2OVJQaWlnZEdyRFNsZzRvNDEtMG0xTVpiMXZXdG02ZDZpeWRPZS1CdlNLdGx3bmNFbEgxN0ZNS3VGdEZLYlFsNDJ6MWxBM0VYR2gw?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T21:42:00.000Z"
-    },
-    {
-      "title": "ダウ平均は続落 ナスダックは大幅安 ＡＩ関連への売り再び強まる 米雇用統計は予想外の減少＝米国株概況",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wZFlsRVpJbHRCQTIweXZDTE9GVHpYSE9vWThyZzJrOUhGWHJ5eU8wck9td2tER0Q2anZjNi1vcWJqR2NxVVBpaA?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T21:25:43.000Z"
-    },
-    {
-      "title": "日本ホテル＆レジデンシャル投資法人【3472】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KWjU1Rzhzb1VrR2lQVXhCbF80OUJielNpeldOZXdXS0tvZVA5X1RCLS0xRGhjOWRSeXZEQkp1NDNRcVFsOHFqVlRsdE9VUW5FMlE?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-05T02:00:26.000Z"
-    },
-    {
-      "title": "シカゴ日本株先物概況・4日 日経平均先物は1635円安の6万0150円",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4X0ZoZ3NjdXRrQ1BPYXpTdXpUUlE4cDhTMEwyMGgzYnNYOG9ZR0lZYmN0dlRhZ0tJNzcxVTVIaExPaUNRZUlzRFlQTlNsUUVpbVMxZHY1ZTllS0FFREUxWmVwZTBKNThDNWpqRg?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T21:50:42.000Z"
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
       "title": "NISAで人気の「日本株」ランキング【2026年12月】楽天証券の「NISA口座(成長投資枠)」で買われている「日本株」の買付金額＆保有残高ランキングを発表！",
@@ -207,165 +228,144 @@
       "publishedAt": "2026-12-04T22:00:00.000Z"
     },
     {
-      "title": "2027年注目の投資信託 フィジカルAI関連銘柄についてプロに聞いた（東京海上アセットマネジメント編）",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8ta3lPU2Z2VFVTd0ZkOXM4QmJ5S0VHTndkemJkS2FOUUxZUjJIa2FtNXB3MlpMQlpTblZtcVpTQVh2cWs0UV9FN0Z4aHdsd2J2ZjdlYzVraExqZTZHVi04U0J5QWZZcjFYa09CTENreFp0Q01fSnI3TkpR?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T00:22:02.000Z"
-    },
-    {
-      "title": "インヴィンシブル投資法人【8963】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40V0tpa0t5VDZKQ1h5U0xUMVo4OEdWV1BNVVBLRHBVek5jZkRPMGhTVXIzNkRRZk1NeVVGSThLdGhYNGQ5RVYzRVFEa0FhQ1dGWkE?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-05T02:10:28.000Z"
-    },
-    {
-      "title": "米国株23時間取引「機関投資家でも需要拡大」 米市場関係者の見方",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oTzY5SjlLWXRORE1wdzdTbkhiMEQ4NjNmN0dnMFltRXJOZ0hSalRHTnYwWjVXbDBBbERiM1dnZkNwYzRtTjhrTVIyemJJSEkyQUE4TkoxS0tGaEFhdDJzOXpFOU1tNDVmR3Jabg?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T19:56:35.000Z"
-    },
-    {
-      "title": "建設業界の退職金上乗せへ 厚労省",
-      "url": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
+      "title": "大型クロマグロ漁獲枠 25%増決定",
+      "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T22:32:01.000Z"
+      "publishedAt": "2026-12-05T12:39:32.000Z"
     },
     {
-      "title": "万博建設費 当初比で計464億円増",
-      "url": "https://news.yahoo.co.jp/pickup/6605085?source=rss",
+      "title": "ホンダ社長に49歳の四竈氏昇格へ",
+      "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T22:56:41.000Z"
+      "publishedAt": "2026-12-05T03:07:53.000Z"
     },
     {
-      "title": "NVIDIA 四半期報告書の提出延期",
-      "url": "https://news.yahoo.co.jp/pickup/6605096?source=rss",
+      "title": "エヌビディア 内部統制に重大不備",
+      "url": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T00:24:03.000Z"
+      "publishedAt": "2026-12-05T07:59:35.000Z"
     },
     {
-      "title": "規格外コンクリ 空港施設に使用",
-      "url": "https://news.yahoo.co.jp/pickup/6605095?source=rss",
+      "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+      "url": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T00:07:53.000Z"
+      "publishedAt": "2026-12-06T00:23:04.000Z"
     },
     {
-      "title": "楽天証券 情報漏れで被害補償検討",
-      "url": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "title": "西成の病院で看護師一斉退職 真相",
+      "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T09:52:30.000Z"
+      "publishedAt": "2026-12-06T01:32:02.000Z"
     },
     {
-      "title": "過熱する「NISAブーム」背景は",
-      "url": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "title": "条例違反の不動産広告 悩む自治体",
+      "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T09:27:36.000Z"
+      "publishedAt": "2026-12-05T23:19:37.000Z"
     },
     {
-      "title": "競技用シューズの復刻版 人気の訳",
-      "url": "https://news.yahoo.co.jp/pickup/6605098?source=rss",
+      "title": "吉日に買い物 「開運消費」の背景",
+      "url": "https://news.yahoo.co.jp/pickup/6605216?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T00:44:07.000Z"
+      "publishedAt": "2026-12-06T01:37:17.000Z"
     },
     {
-      "title": "Suica新キャラ なぜ酷評から逆転",
-      "url": "https://news.yahoo.co.jp/pickup/6605028?source=rss",
+      "title": "ジャパネット 正社員月給15%上げ",
+      "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T06:25:45.000Z"
+      "publishedAt": "2026-12-05T11:17:16.000Z"
     },
     {
-      "title": "来週の為替予想（米ドル/円）ゴールデンクロスで次は163円！でも、米FOMCを前に利上げ期待は見積り過ぎ ハロンズFX 2026/12/5",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HUElYRk95dktDbUZBR0x1eW9ILWtiTzVjTTkxMXc4OGdCLTk2V1pNZ2dtazZISXF1RHRYNjYxT2ZHNExRd0hmRm1rTXJIdE00VU5oVl9YcGxHbld6dW83NXNsQQ?oc=5",
+      "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T21:03:04.000Z"
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
-      "title": "為替相場まとめ１１月３０日から１２月４日の週",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5najZTTWk5YTJHXy14Y191ZTFIalZmbFh3ZzFpQ0h1WFVqaldjRlNkd1hGQkZNcVJaRUZiSUNxNkx5YnZJNFdPTg?oc=5",
+      "title": "【最新FX・為替ニュース生解説】2026年12月7日～12月11日 YouTubeライブ配信スケジュール｜リアルマーケット分析",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeS1sTlNLbXl5OFZnNkJEcjc1eVAyTDBQcDN6b1BqYS12X3MxVlV3S2RzeFFVckFqbGc4V0lKUzhhcm45RFUwZ1EzemhhdFRHVU8xekN0WnBjVkhnbVY4NS1jOVh1QQ?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T22:50:43.000Z"
+      "publishedAt": "2026-12-05T21:00:00.000Z"
     },
     {
-      "title": "コラム：歓喜なき2％物価目標達成、日本の競争力に警鐘＝門間一夫氏",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTBXTUVRRnZhNDVsQUdoTGpiSl9JUk9GV2pPRkstZVQzWHdqMEVtdE91anFEWlNJeE0xMFVQeV8xY24tVllUQWxqaEcxSnBScWFYXzBDNEhhMXFGX3E3MkNhWm1Vb1VWYmFEUzFiQ0theHdBbF82Nk9kcGJ4SE44dU1xVXlsMkpDSl9iRFlR?oc=5",
+      "title": "令和8年度群馬県低所得者世帯（住民税非課税世帯）への物価高騰支援事業のご案内",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mMU5JRUxfczJpUGFwVVUtbTdNamdkWTZZSkZZbmFzUVRTbDBYQU4xZ1BiNUxLclhFWllLbGpfRjdsRFhkVTZMWEJLRXk0ejFqYi1PaQ?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-03T03:13:25.000Z"
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
-      "title": "【為替】これまでとは違う円安阻止介入局面",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56SHZ2MEo2YkZVOTZkZzFmM1JXNzdud1VqVmprMFhDVDhIV3ZDbUs4TTlDeGNQcUZHN0tsOGZfQWVPWl81NDlacGNIR05ZdnJZNE9pNdIBV0FVX3lxTE44cElYZnJuaHhjS3J2dV9wUnU3aVVJcnhZbkkwaXdfaldqVmJqREVNZXlJZUpnbzR6Vmd6VC1DQ0Z6dkU2MFZzakxPejkxd0gwQmtaYVpJNA?oc=5",
+      "title": "Breakingviews - COMMENTARY: コラム：人口減少は経済破綻を招くのか、日本の経験から考える",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGFqWU84N0JhenZ0bU01aC03WmJyeGE1cThnOUEtbmVINTdnVnJqNllURDJPWVpQc3lSX0tjeHE1dU5aZGhUYUFxWDE2azVxb2pGR1VrNVdoZzlyQWpZR2xhRWFHSk1fUXBGVEkxY3FMMWRPdTlPN3BjZzRDN1lmU0U2S0l0X2tsT0M0NDN1dng?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T00:15:00.000Z"
+      "publishedAt": "2026-12-05T23:16:32.000Z"
     },
     {
-      "title": "経済財政諮問会議",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnUHlUbWN3dURzWG10NzBUNzNqcGJWLUN6Nmg3Q3FjbTg1MGZfNmVxdHplWk1KS0kxREQtNXBxT1FoTHladi1aM3VLaV9sdlJ1aEFXQ2NfT1AxcXhha0lqVkdTR1J6Qm1uVGJXbA?oc=5",
+      "title": "台湾危機、日本経済に何が起きるのか 6日朝刊で全シナリオ一気読み",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdkNvdGFKQmM3bGFYNE95WlBpLXNvdkZVMkt5U2REVU00N2FDaHdWNkprVFhmVTdGUWU3ZFRhVzdnSGY2VmJGN3VqaWR4dU1JYnAzd1ZIV0dmZjBMNm9NQ0FPeVAtQVg2ZGFfaQ?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-03T12:19:52.000Z"
+      "publishedAt": "2026-12-05T17:00:00.000Z"
     },
     {
-      "title": "政策金利の2%は決して高金利ではない（久保田博幸） - エキスパート",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOThTUXZOTlA5TGcxN0Mxd2NjOW1YeWxXT1RSUG52N1lJV0lxSWd2M19Tcm9vMUp6cHVWb21SUjFXTDZHT2NIRGNmYVdaZVIxdFAxS3B4UWVrdS1RYzMtUFh5bTJrWW9LdGRsRVFGeEFSLWZvTlhTVGJPTGtNb1pMWGc3RE9BUFZR?oc=5",
+      "title": "国の交付金を活用した物価高騰対策",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BY0xPNEV3Q2dVUW8yWFBmdHVwaWdEa284bm9XRVRDQ1AyQnJ4Wk04UTc2WUhGZHE2cEJjNnpRNWt3TklhUi1KRl8tWHJvcktnTWwwUXRVOFdYMzNMTS1IQW0zcWk4Q0FFOXpkNUFBM09QRVBfMGx0Z2hlUmcxQQ?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-05T00:40:05.000Z"
+      "publishedAt": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "「サイバー・セキュリティセミナー」を開催いたします！",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43b1YydThlb1U5cGlXNk5KMkU5WGY4cWdvUHBrTHVRbXV2a1B3TWxvTHdocHIxSXNyeXRaZ0Vxc2c3ajFTakU3Uml2VnhiVjBVa01TcThsU3Y0VWxDOWFr?oc=5",
+      "title": "金利のある時代が到来！住宅ローンの負担増を「銀行株・保険株」の配当で相殺する資産防衛術（＠ＤＩＭＥ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sZzFoVFc2UDc3cnhrLTQ5VnZqS2lLVzVwbG1Tb3VKbnRWSGtLQnNjSE1Yd3ZHOEI5ZC1XVGRSWnE2MU1EbTJVd3ZBejU4cDJoVGxETXBPM1Bsc0RxNFY5RXM2MFB5UVZaOEI5dHp6U3VhdmtydW5FODlNZTRvYkU?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T10:18:46.000Z"
+      "publishedAt": "2026-12-05T23:22:06.000Z"
     },
     {
-      "title": "日韓経済、半導体が強めた結びつき AIブーム反転したらどうなる？",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjVjlrUGxHWTRpbHZWN2pMLVR3S0hhTWkyM1lNZVBteVZ4aWZnamRsY3F3dF9jSlhmWVQzdm9obEJvNXMxWl93WjlEWkNMVnA2cnhLRjBsbFk4cExuRjNPRVJQbFRHcWs?oc=5",
+      "title": "北海道経済対策推進本部について",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvSmpNdlZGbWwtOGVBNGtjQVMwN0k4dm1SWDBWTWNsUEJwUUR3bTRkbV9SMWJVXzNLZnA0VTVJc3VxVzhYbkRwRTRISXlJLU9xUF9iQzNWMGlvMkJFRm1B?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T21:00:00.000Z"
+      "publishedAt": "2026-11-25T08:00:00.000Z"
     },
     {
-      "title": "日経平均は荒い値動き、為替介入の警戒根強く",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZnhTWG8xaUViSkc0WXB0UjJHczNETzdqNWlWMnFDSjJ6MmtyTDhKZlpZcmE0S2RocGd3SmNtZ2Q2blVkeEs5dnVaclNwaExCLTdXWmlYa0hhVDYyb1NHdERWVmRCeHliZVY2UQ?oc=5",
+      "title": "何立峰副総理、仏経済・財務相とオンライン会談",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nangtMXlnd2ZkSVktdFhqM1g3cTNnVmtlQXRvWlI3dmg4RVA5dEVGZTFJTS00cVlheFM5Nm9zV3h5N3VNa3hrNEZKY2ktQ3ZWSWlMMmR1MmNfQ2FFcUFEdzNvQWt3LWNfZi1wa0lmRDJ1bjFFX0E?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T19:00:00.000Z"
+      "publishedAt": "2026-12-05T14:22:15.000Z"
     },
     {
-      "title": "視る日経！ニュースNEXT▼１日の経済・投資・マーケット情報を深掘り、明日に生かす！ - www.tv-tokyo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVR4TEJ0U1FTcjctU3M1N3R2bnBjbkVUcTN4am5TbXliYTY2a202NW44VDNQdWkyVVZpR01aV0pqM25zemdTYmlZeGkxQjFlQWxkalpZTklOME4ycUdZaVdnX3k1UWZ6UThHcVgtUEt4MzFXUEJwOW1yOGxwQVNEaWlYMDhNOE5oQnhYRVVKRXNWZw?oc=5",
+      "title": "高知市消費者物価指数",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uUmJkYS1SUHdvVm9HUDN3aWtNYTBmdjFZVGRFYkl1a3pZUk93ekYtcDlGZTRnMEFSamxrMEtBbEhTLTJGYTBmVlJVVkdCTGpPOW1N?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T21:45:15.000Z"
+      "publishedAt": "2026-11-20T08:00:00.000Z"
     },
     {
-      "title": "経済コラム：市場の信認と必要な歳出は両立できないのか",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbl9oWk10YTZ5cUNlZVZVcGNGXzJMUUQ4Z2dYUHhFUllrUXJILWdXRWZnV3N4TVFiSXdHc3Y4QTZ3QmZlcGc3bU5SSU4zVXZaLUVXTldyM0NYVGh4Y2FkRl9id3RaZ2tWUVFBcGdYLUNQdEZFYVZVMlFVMGlNRjZ3M2p3?oc=5",
+      "title": "じのーんくらし応援給付金のお知らせ（物価高騰対応重点支援地方創生臨時交付金）",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FeDBwNFlBYXZJMWUyamdhcFNlbk5xaTJ6VjhuVGNvRWdGWUxhQ3BUQWdZWDVUZGxMcWpJWHNaQTJzNmUwNGpEcDVEaFRlT1Vka1hubHlSSVVSa2QyQ1FxclVBckhUSjZBc2c?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T06:29:46.000Z"
+      "publishedAt": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "FOMC利上げ確実？政策金利の最終到達点は＿来週のドル円見通しと注目経済 指標（12/7～12/13）",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qTjdsU1dkNUNDdUtiQ1dfMUlXWmp4X0l1bEhMRDdJdFFkaVBNMDNybjkzT3dNUzZmdnBUZEFXVXd0bnFrX2drOVhGQjFUdjZZdkVDeU5ncS1RRUw4UExncnZ2Yw?oc=5",
+      "title": "長期金利の上昇が加速、「ターミナルレート」も引き上がる？ 住宅ローンや債券投資の判断のポイント 野村證券・美和卓",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CODR4SFN3VHlXeUVXOTk1ZDRCcTZJeHY1ODZOM0doa3FhRVZOazBrT1VEX2hic2tmcGx3RERpeW84bnZibzk1d3FYaG9OVFRreW5KaE1vUncxbFRPRHl3?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-04T21:31:28.000Z"
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
       "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
