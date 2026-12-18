@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:53:26.676Z",
+  "updatedAt": "2026-12-18T00:56:10.468Z",
   "policy": "free-rss-title-url-only",
   "fetchStatus": "success",
   "items": [
@@ -8,35 +8,49 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYVlDRmRJUlM5Vk1QV2pIYkt5WkZBanRXWXF6eFo4ZjdoWDZOa0lUUXA2TmsweThzODNOZElJU2trbEVUVHI3S0JKajBoNms5UmREemVuRHFacC1FNFBYRFhiUlJoZw?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-16T16:45:58.000Z"
+      "publishedAt": "2026-12-17T03:19:42.000Z"
     },
     {
-      "title": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MWN2X3paSjd2OTZtUTRmUjlHZVNhenpwdjdPRUM5WTBPMEI1VlI5Ri1FWXRmNTIwTXhFRU5FQlAtZm5nQUZNR0xFTFQ1OWtzZjhuRXgtRDVVaVFIQjdaRWxkeWZ6WmJGYjVvQmlrZ0M?oc=5",
+      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KRFFtLU52aUlfOXlGUmEtRzJRU3laLVZadzdHRGcxVUVYTjJtZUVzeHQwTWFPLTIyZkJhVHlJVUtNdGg5UlF0Tk5MR3pEcExGNkM0cW0waE5jV1UwQ0wtWWxkUXBfOG9CSWlMYThmTQ?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-17T00:09:35.000Z"
+      "publishedAt": "2026-12-17T23:00:00.000Z"
     },
     {
-      "title": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9naE5PTTlXbGZkQnA4UXZpYlppdW4wcFQ5VWlzVHh6c01rSXVjV0lrQmg3dmVyRUNDb040RlROWTU0Ri01bXBTZ0tNZmkxdlRPTWdvcV9ybG5zUG9OUFJVSDBFTDAxMzFJLXJGZzBNZ3lwWVNHdTlOTkhzNlYtZw?oc=5",
+      "title": "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事録・介護記録・シフト作成など、30種類以上のAIエージェントを標準搭載",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXWVUzOC1XdGN5eHlmU3owNjRiRy1LUTVDcDU5TUE3N1NET1c2eXZoZnlSVXpteHhQXzVrRmZEVGE3RHFFdkxOVl9KdmNBTTA?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-17T01:12:31.000Z"
+      "publishedAt": "2026-12-17T23:30:09.000Z"
     },
     {
-      "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
+      "title": "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFBaRDJjSE5oWDh3X0dkRDEzM1A1MHM2YzdXbmZKOGpaS0xFaWJwd2pDZ0x6aDBSbTVscWNCUzctcS1iRWYwVXZTTnN5cm5xRm1IUUNJQlBNdDJma0Z0YmRJdXZhUFF3b2ptTjQzNXp2Q3dPdlpyM05fMXVhNEdqdlh3d1E1Vm1Ic0VDOXg3M1JMUQ?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-16T22:45:00.000Z"
+      "publishedAt": "2026-12-17T22:14:24.000Z"
     },
     {
-      "title": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd0lvc09jUTJQc2Vrc1VVR1psWHY0VjhWMjZtclFOVmxZZlA1VjNyd1ZoZlF6UXAwcWNCTmwtSUdFd0VHTi1hRms1MGFEdE9UblA4Z0FQandYV1VNZ1dnQzgtX0ZVNmU5QUlvV0tneXh3d2doNXVEYjdjLVBMTzA?oc=5",
+      "title": "今年のブレイクスルーに「数学におけるＡＩ革命」選出…「リーマン予想」証明などで脚光",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuLWM3X0cyZkVzN0tEY0xfcThGLTIxUmNLZExRUlAtWlVOdXNOVE4zUklETkdsaWdqcUdPczI5Z28xVUlKSElUVGtOcWdrWUF4SzFiRzRXZnluRnB3VjRZdlBlbzQ?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-16T22:00:00.000Z"
+      "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "title": "NYダウ1000ドル超上昇、エヌビディア11％高 AI関連に買い",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02VWFCeGNSakV6ZWtMYk1KNVRvM21yV2ZKNEQ0b01kaG1JNndXZU5LTWlDTV8xaUU5NzZDR1M4NUdEVjZWZzZHVHh1SDFDYXg3S0M3YV9XTUJ1YVFxMFZQOFBERzBkckE?oc=5",
+      "category": "ai",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T22:31:41.000Z"
+    },
+    {
+      "title": "【あす開催】神戸で“全席無料ライブ”！リトグリ、AI、平井大ら出演、500機ドローンショーも（Lmaga.jp）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKUU9hTHNEcUpNNGdOalItNXVtLURkOS1odHlFMHZ3Tk9JNEpoVlZDZWx6WDBNaE9UZjhCYjdLekNOaFJaUURkODFKMUlNbDhLY000Ry01bjVHZU02SWVxekFhenBjYjNUR0dOekVOWmM0WXc1cXNlTWxsQXVkQmc?oc=5",
+      "category": "ai",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T21:46:44.000Z"
     },
     {
       "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
@@ -46,46 +60,67 @@
       "publishedAt": "2026-12-14T15:00:00.000Z"
     },
     {
-      "title": "約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9rWE94eUpNdDlwWElyWHZXMGMwUjBYdElUZFdEcUltb25nR0pFRVJ2NUpyeTlDcW5aMWp3VnU5Yjd0YmdxOUxvaDRhZjh4Z3phanpYb2NpcWJTWXc?oc=5",
+      "title": "AI時代には「人間」こそがボトルネックになる――超知能AIの時代を生き抜く「生涯保育園」の思考法 #斉藤賢爾",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqeHZFSjh1eFRPMmd1YUxNSkE1TGdjWEhLMVF1dnpZWHk3dmdwUnY0TXlWV3dPM0V6bnFZcWZIaEdFRXpyZTJvNHdmc0c3M2RP?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-14T03:38:06.000Z"
+      "publishedAt": "2026-12-17T21:56:32.000Z"
     },
     {
-      "title": "2026年就職・転職とAIの利用実態調査",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zdDhCNzNSMU4tX2U0ZlJhcFNMZEgtR3RldkNSMHAtalA0SmFTRzVyVmhBQU5TN3VXNmhLTjlhOHBHc2dlLThxOGJWcEZzc2l4a1dPMEl1c1VHMXZsVFE?oc=5",
+      "title": "国が23兆円の官民投資見込む現場AI、汎用AIと異なる3つの強み",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBETDJHbHlwa0Myekw2Z0o0YlBDMkRpZ0g3MzRBWm9iYjRid05aV085VlgwbFhfNUEwOXloazZvMEIzT2RmdllZZDd1M1BqVFIwWlRsOHpRb04xelp1T0FmYmp0Rl9YNXJOb1MwQg?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-17T01:01:20.000Z"
+      "publishedAt": "2026-12-17T20:00:00.000Z"
     },
     {
-      "title": "事務職437万人余剰、AI人材339万人不足 人手不足より深刻な人材ミスマッチ",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tczM2QUdncUs2WWhNY1lIVkFycEhXQlVDd2VlYXpRRDFmRjlfbW1Ib2pRWS1nbURnZzRkelhmbDh1WjNzU093OWJuc3NXa2Y5aVZERHpNVHoyOTJyM1F3NTZwTGU0eFk?oc=5",
+      "title": "AIを使うだけでは、事業は伸びない。ノバセル 田部正樹氏が新刊『属人力』で提唱する、AI時代に磨くべきスキルとは",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1na3FmX25GQVBPTExuUm9UV0pMYlIwaHg5aWhYTTdPNC00Wll0Qy1VejVoV3lCM1Z3SEpjaFNIT1RBT1pnN2p1YUhrQV9UX1JDNGRsazFta3k?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-16T20:00:00.000Z"
+      "publishedAt": "2026-12-17T23:04:13.000Z"
     },
     {
-      "title": "富士フイルムビジネスイノベーションジャパン・旗生社長に聞く、AI変革の本質",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBacU1CeTdKeHF0dko3ejh0MDg3U0ctQVV6dThNVU9zZFZmZFZfdHNLOG83RmNEQnd3d0tVc1JWNWtWVTlvdkxsS05KMkw?oc=5",
+      "title": "姿を消したマイクロソフトのAI機能「リコール」--復活の道はあるのか",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IcWtxMm1wWVdpUlY2ZkFjcmRwanYtTTRiSWFfX2ZRRjdNS3F4VmpQQ05yZ3J3aHVJcktoRnpxUmI3RzQzTkRXVDFnRUpVRGgyT3M4?oc=5",
       "category": "ai",
       "source": "Google News",
-      "publishedAt": "2026-12-16T22:00:24.000Z"
+      "publishedAt": "2026-12-17T22:00:00.000Z"
     },
     {
-      "title": "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yeEQtODN0WWJFT0tTNFRJLXRCV3pGQ1VTdGM0MlE2dUdfUUpxVXZDRFJid1FhcmNiUnByZ0J2M0xoYjJ4T2MyOUEzQTlNZTEyQzZPbVd5Mjl4OUx0Zm5mZTc0Y3l5Y1E?oc=5",
+      "title": "EUがTikTokに巨額制裁金3300億円",
+      "url": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
       "category": "ai",
-      "source": "Google News",
-      "publishedAt": "2026-12-17T01:25:04.000Z"
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T14:19:07.000Z"
     },
     {
-      "title": "米4州司法長官ら 米中AI大手提訴",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT3U0SUtKM2pUZi1QZkNRc2t4eVdFNlJFeTVKLXBnSFk1S05MVXdrWHdpOUp2MjMyZnlfUlMyNFIzUXpGWEMzakkydTV2OG5V?oc=5",
+      "title": "ローソン 調理ロボ50店に拡大方針",
+      "url": "https://news.yahoo.co.jp/pickup/6606614?source=rss",
       "category": "ai",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T22:53:24.000Z"
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T13:01:24.000Z"
+    },
+    {
+      "title": "ドコモ通信障害 欠陥とミス重なる",
+      "url": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
+      "category": "ai",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T08:01:17.000Z"
+    },
+    {
+      "title": "Google制裁金1600億円支払い合意",
+      "url": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
+      "category": "ai",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T07:56:15.000Z"
+    },
+    {
+      "title": "建設業界のAI 若手成長どう支える",
+      "url": "https://news.yahoo.co.jp/pickup/6606549?source=rss",
+      "category": "ai",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T05:36:58.000Z"
     },
     {
       "title": "米4州司法長官ら 米中AI大手提訴",
@@ -93,13 +128,6 @@
       "category": "ai",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-16T22:49:39.000Z"
-    },
-    {
-      "title": "EU AIによる解雇禁止へ法案提案",
-      "url": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T02:52:25.000Z"
     },
     {
       "title": "AI同士が雑談するサイト 注目",
@@ -116,179 +144,165 @@
       "publishedAt": "2026-12-16T08:54:10.000Z"
     },
     {
-      "title": "ChatGPTにPC操作代行で新機能",
-      "url": "https://news.yahoo.co.jp/pickup/6606380?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T14:04:09.000Z"
-    },
-    {
-      "title": "コーセー 顧客3千人の顔写真流出",
-      "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T08:48:50.000Z"
-    },
-    {
-      "title": "ハッカー協力者拘束 日本警察貢献",
-      "url": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-14T22:58:15.000Z"
-    },
-    {
-      "title": "引っ越し手続きの一元化 課題も",
-      "url": "https://news.yahoo.co.jp/pickup/6606268?source=rss",
-      "category": "ai",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-14T14:11:30.000Z"
-    },
-    {
-      "title": "日経平均株価の指数情報・推移",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T22:58:55.000Z"
-    },
-    {
-      "title": "日経平均株価、米のAI・半導体株高が追い風（先読み株式相場）",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbUUzcUItUkQxeDR1ZWt1UEZCaTgzb1EwV1lfVGZJcG9GYTFlNHhaV25jY1JOQlgxOG9ZQXdnTU15eFpBN0dTNjRuQ3hoOTAteXhiMVd3TUhVelF6S0QxZzllSTJKdVlVWVJHUA?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T22:30:00.000Z"
-    },
-    {
-      "title": "企業の「設備不足感」は株価に有利？ 2つの観点と日本株見通し 野村證券・池田雄之輔",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3WlNMUDdoZHJlSktIUE90OUhhTTdsT3BGVmdPYVcxSXlXQXNveDgtdnJQZExBa0pjUzVsdExEZ1VlNllCMUFuYkU5VVF4VXBTYUdNTzBWMF9pcWhJQVVV?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T09:37:17.000Z"
-    },
-    {
-      "title": "米国株式市場＝反発、半導体主導でハイテク株に買い",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVlGazlHM1JmS09CX0VWV2hCRjctMkhWM2xTU1dsanVickgzczJnZHhpbjAxT3BfaHVIcnZqTW9iVTNpM2h1NmhSd0JVZHBjdFEta0ZTdTZXUVRXeTJkX01mNG5OLTB0ZmJHSE92RXNIa0pnRlBQcjZDOVM5bWlzeXcwTlZkTnBBamhLOW80dzE?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T21:39:12.000Z"
-    },
-    {
-      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月17日記）",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vWWhEV0Zhd2d5MW9Sa0VmZWdUVGRaM2ZCU0hBSjZ1dkVyRTlQSExjYXRLUC1VZ3ZIOUwxSkI4OGMwZ1ZvQVRVODdVc00zZnRZa3hRMDlXQVBIb2pzZ3o0Tw?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T23:14:20.000Z"
-    },
-    {
-      "title": "米国株4年ぶり年間下落迫る AI不安・利上げ・民主党リスク重く",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRDV3T2FGa21zWnF4a1Q1a0x4bmhuNDM0elI2b3hNWEZUaHJDcGF2UE5vUWZEUnRsN2p2REFpWlh0S3llWkFKLVpVWjdhQnQzQTNYY0dfd0pjYWE0UktwRW84TFBCTGhkdldJSQ?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T21:18:34.000Z"
-    },
-    {
       "title": "ジャパン・ホテル・リート投資法人【8985】：株価・株式情報（夜間PTS含む）",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nUC1zX25wWEg4VnNPMFZCQ3d3QU1QYy1Oa0xwSFVjZG1vMG9JOUFENmhpUUlpLVl0SU5Qam5uZGVJSEgxNFZlM01PZHp6dnR4c1E?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-16T23:24:58.000Z"
+      "publishedAt": "2026-12-17T22:31:02.000Z"
     },
     {
-      "title": "日米株価急落 FRBタカ派化の影響が1日後に出た2つの理由 野村證券・岡崎康平",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvdFdTMGlJN1VKUmQ4eG03VHhOdmI3aEw2bmUzSGxLY1lQZGpfTGhEVmItOUpXMkN2R3IyOUczMjV4VEJlamNobGVvcE91OUlzX1pNek9DckYzU3luYzlv?oc=5",
+      "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月18日記）",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBVk9VQ1c5YUtjRDdXcVRzSlB4OWFxQXFxN1pkaFNBZW1pT09TQXAzNmhVQmtZM01qV0NXa0VxMmNsaEl2WWJUWDlGWHo1NTJOTnctWFF2Z0JGSk5NNng1dw?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-11T08:41:30.000Z"
+      "publishedAt": "2026-12-17T23:21:09.000Z"
+    },
+    {
+      "title": "ランドピア[716A]の株価・株主優待など。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FMlBhMXp5dzg5OTJITXJMZm5UQl9mem1uR2NvdEFFZzlab1dWTll6ZGo2RTlObmV4TkpTWmRkRllpUDBUYzQ2NFp4a2NkdUhQdUdvU0N2bkNRdw?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T23:43:10.000Z"
+    },
+    {
+      "title": "iTrust ティンバー｜足元の森林・木材関連企業を取り巻く投資環境（2026年12月更新）",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDJuTkg2c2oyU0RDam1mbVdUX2VkWC1WX0Y3SDlfMF94eERITW81WXRQLS1mVWM1NVpxNjNLRUZ1b0MyYVphTWREaC0yZGtIcVpCQmdoSnVQNTh1MmFQd09oay1sY0ljLU5iSXlldFdZTm5waUJ3VmlIcm1WR09EMEloWWdwd01CWnkzWGZCaHF5ZW5hUzBkaWtaclV4bXppTW9YcGxOenhaMGtLbE5hUGhFYnpuUQ?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T23:41:11.000Z"
+    },
+    {
+      "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wQ3RNV2hhVy03VkpPZGZDT0RMX3M4cGxaUW11ZEZRVmR0dUpiU3lQM2EwSHdMcmdYYkQyT0NmaVdXUWg2MHVkc1d2enl6Y21XMVZobFlHbFdBbFktRC1N?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T21:58:05.000Z"
+    },
+    {
+      "title": "個人投資家に選ばれる企業へ。非財務価値を「成長ストーリー」に変える発信術",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9meGQ1aHZxbXFxSXZYOEdhR2FRUDJWMG1LTjdOTnNyamxJME4ybE5TRXlCaGpLWnlzczA2YU5xUm1wWnhGNi1mMUhoT2Y?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T21:01:01.000Z"
+    },
+    {
+      "title": "米国株は大幅続伸、半導体などAI関連銘柄に見直し買い (朝の材料チェック)",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14V2MzOTUzMUlxdDJDNmNDYjBzSEVwQVNLSFZZYm1YMk1KUkNGZm90cFJCZFNfYUJOLVl4SjZBNlVRZUdHQTJtRThQMGV1QzNaSGkxOUNn?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T22:20:00.000Z"
+    },
+    {
+      "title": "日銀12月短観から業績・株価を先読み 株価にポジティブとなるセクターは？ 野村證券ストラテジストが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EOGpkS2F6RC05UVpMWnNjdk1XaEIzNDRRTzQ1OEw0clJmY3BBallZUzl1SFVXOGtfcURXT243eUt5VTB6dGZESjlZVkNycWk5NXo0TkVLRXk3QWttTnI4?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "title": "米国株式市場＝大幅続伸、ナスダック4％超高 ハイテク株に買い",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZTJ4ZkRQZzJZMk1KYVBKLVFVY0o3NDRySkJlR2wwZ1Zqd3J6ZEcwVG1TLUgyeF9xMUZJTXZuUUp0RzJZbGRvdTJBU0NUSmRnYlhHbC1PYmFNQmdld2U4Mjh6cHBaWkZHMFZybXp1TWV6OGF4dkhOdFh5TmgtV3E5Vzl3SGhEaXVqRVpyOFdWVTU?oc=5",
+      "category": "invest",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T21:51:15.000Z"
     },
     {
       "title": "星野リゾート・リート投資法人【3287】：株価・株式情報（夜間PTS含む）",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CQV9Palk5RkMtbnlnU1I2MFhYa3FYaFIwVkdmWHllUDBHLXJaOUhXUENNQnRkbnRWak56OE1jeE9RdDRlaHJlU3ZMa2RrZEc3UUE?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-16T23:24:21.000Z"
+      "publishedAt": "2026-12-17T20:32:43.000Z"
     },
     {
-      "title": "日経平均株価、一時800円高 AI半導体関連株が全面高",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56S0l0Si1scmhUUEE5ekQ0elZ1cFpONXAwVjlNMjJWRy02aEhjbmRxUDQyckJxNHd4Q3hNMmZwTHFuRTN0Y2stY2ZtRHZBeVdaZndrUkUxMHM2OTB3NmJrUm1kY1FJRm10cUdmOQ?oc=5",
+      "title": "ＩＧホールディングス[686A]の株価・株主優待など。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kSWF5aktlY241OFJTYTloLXlFNS1SazVyVWlBM3dnX0RPOXlIb2dpcEkyTXBvYVo0RGdSMllFWTJpU0psenBCU0NORnFJdnVMUWlxeUlCSndOdw?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-17T00:06:15.000Z"
+      "publishedAt": "2026-12-17T23:43:10.000Z"
     },
     {
-      "title": "eMAXIS Slim米国株式(S&P500)【03311187】：基準価格・投資信託情報",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEMU9Tck5nc1F6c2FMaUVWSm52cXRNVUY1b0cwYXZHZlFpRHlQNlZtTHp2eGZBZFAzQTVhaW9LVlNhREtGT0dQNnl3X25HRlRaNUF4RA?oc=5",
+      "title": "レーティング日報【最上位を継続＋目標株価を増額】 (12月17日)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mOUQ4VG1KZTJDd3dZYnNmVGdnUkgzVDhMTktXYXJkSEV0ZW5zeFBEOEE2TEhBaFZOd2FXN0xMUDI4V0YtZk9vTXhYYWI0Nm1pUWVISDM5UEhQZUpubzRRNA?oc=5",
       "category": "invest",
       "source": "Google News",
-      "publishedAt": "2026-12-16T22:24:33.000Z"
+      "publishedAt": "2026-12-17T08:00:35.000Z"
     },
     {
-      "title": "パイフォトニクス[680A]の株価・株主優待など。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wdUczQWFCUmdiMDlYcUNMUFd6dTRHWC1pMnVCZU5yMmo0S3NhQmdiMjFsQzBTeDd5OVY0SGEteVdPZjdSSDdtVFQybVVweG1yZUFVOFVweEdTdw?oc=5",
-      "category": "invest",
-      "source": "Google News",
-      "publishedAt": "2026-12-17T00:16:23.000Z"
-    },
-    {
-      "title": "情報漏えい パーク24に行政指導",
-      "url": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
+      "title": "ECBが0.25%利上げ決定 今年3回目",
+      "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T12:23:30.000Z"
+      "publishedAt": "2026-12-17T13:46:01.000Z"
     },
     {
-      "title": "韓国訪日客 初の年間1千万人超え",
-      "url": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
+      "title": "個人金融資産 2522兆円で過去最高",
+      "url": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T08:24:28.000Z"
+      "publishedAt": "2026-12-17T06:54:57.000Z"
     },
     {
-      "title": "エーザイ 39年ぶりにトップ交代",
-      "url": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
+      "title": "羽田事故 一部乗客に指示伝わらず",
+      "url": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T08:08:36.000Z"
+      "publishedAt": "2026-12-17T02:11:41.000Z"
     },
     {
-      "title": "アシアナ航空 38年の歴史に幕",
-      "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
+      "title": "新型パジェロ発売 7000台超を受注",
+      "url": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T08:01:29.000Z"
+      "publishedAt": "2026-12-17T08:29:04.000Z"
     },
     {
-      "title": "勤務時間外の連絡制限 実現する?",
-      "url": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
+      "title": "玩具商戦「キダルト」層に存在感",
+      "url": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T10:09:20.000Z"
+      "publishedAt": "2026-12-17T22:42:12.000Z"
     },
     {
-      "title": "新免税制度 買い物控える訪日客",
-      "url": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
+      "title": "無人餃子店が激減 ブームなぜ終了",
+      "url": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T00:13:11.000Z"
+      "publishedAt": "2026-12-18T00:13:00.000Z"
     },
     {
-      "title": "愛されるロングセラー菓子の戦略",
-      "url": "https://news.yahoo.co.jp/pickup/6606530?source=rss",
+      "title": "東横INNなぜぬいぐるみ専用ベッド",
+      "url": "https://news.yahoo.co.jp/pickup/6606645?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T01:15:29.000Z"
+      "publishedAt": "2026-12-18T00:05:02.000Z"
     },
     {
-      "title": "塩パン 韓国スタイルで再ブーム",
-      "url": "https://news.yahoo.co.jp/pickup/6606462?source=rss",
+      "title": "日立企業CM なじみの歌声消える",
+      "url": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
       "category": "invest",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T08:20:33.000Z"
+      "publishedAt": "2026-12-17T02:56:24.000Z"
     },
     {
-      "title": "髙木経済産業副大臣がG7貿易大臣会合（オンライン）に出席しました",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZQnNXbG1nVGkwTWIyWjR5MVhLMGdRZ29aS0Z2RmVXRmo0UmRHMFFHa3VRTHZXY0IyWmFqRHR0ZUFJLWtMM2kzbmNCc0RiNWdZRlpHRmZ1MEFMUHN5TEpTR0F6dw?oc=5",
+      "title": "日銀、政策金利は31年ぶり高水準に 7度目の利上げで資金調達への影響は？",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5eUVVcFo3Wm13N3F5WGFTckZpR3RXMFNWb3MzR0M4ZG15Y1J6ZWZWSC1uMTBDdVYwQUx0NzM0OWxuclB0blI0NkVKUVlDX3FFOWlwMGdGVjAwaE9hYlExX19QSF9RTGpwMnd1WA?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-16T15:56:56.000Z"
+      "publishedAt": "2026-12-17T20:00:00.000Z"
+    },
+    {
+      "title": "日銀の追加利上げ、長期金利が再び上昇する可能性＝全銀協会長 | ロイター",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnlSeTJMLVhPaTEtM1NIZWRxUER4amd6YVQ4cEZlRWE5MUh0OXQtMktfZ0FaSWtFSF80OHM5eUhrcmtNWUZ1NDBCZDFiM09WV291aE43NEdjeU50aFZoWjZoYS1iMXdjdW5HZ1Aya1FIT0hVQ0hCSG5MY2xYWUVUeTNxdnJKa3c0Y2c0T18tU2c?oc=5",
+      "category": "economy",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T07:04:39.000Z"
+    },
+    {
+      "title": "ターミナルレート「1.5％」と考える企業が約3割 金利上昇と原材料高のジレンマに悩む業種も",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WUWtRZjVkcEFyam54T3hITHhYNUZDR1NJZzBKS3hfeGFfd2NacXVmUlRESmhsLVRJeXowOFF0N2pEMHlfME9yZGxRY29wNlE1dFBNa05tU1UzbEczLWtrX3ZLVlk0UQ?oc=5",
+      "category": "economy",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T02:02:27.000Z"
     },
     {
       "title": "個人向け国債の金利2%超えで注目！過去の金利推移から今後の見通しまで解説",
@@ -298,11 +312,25 @@
       "publishedAt": "2026-12-16T00:00:33.000Z"
     },
     {
-      "title": "【経済学部】「欧州議会がやってくる!!」世界とつながる特別講演会を開催",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDbEZYZkJ6ZHAtS2hyRU1ENnhSSjNBYTk2b3p2bndiWmdNXzJheHBxdTVsNHdvYnZRb2hTemRIdGZhTW1Ob1h4bG9md0Ric0RBQ1VtTTZR?oc=5",
+      "title": "日本カザフ経済官民合同協議会開催、デジタルやグリーン産業などでの協力可能性を議論(日本、カザフスタン) | ビジネス短信",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZVWptbHZZLTBTVUFOcmgybnE1MVhwajFLdmhpdE9KOWhOZTZhYjMzZTFXdTFacWllaS1TRlFJTXVncE5BVDBnTmdiaFJGSHZ0QzNyXzhOVFhfTlBzLXVCVmRObEg1N0pNYWM0RHlR?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-17T00:10:16.000Z"
+      "publishedAt": "2026-12-17T15:34:33.000Z"
+    },
+    {
+      "title": "髙木経済産業副大臣がウルグアイ東方共和国のスカシ外務次官と会談を行いました",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwMVk3U2VzY2RELTVSMGpXb2ZsalNKd3M1Q0dVeFBnT0MybV9QU1djZDMxMmJJdVkxN0Y2eV9qRk54dURIRWZ3UVZfclBlX3BheGhMck1yWWQ2U2pwUzlkM2RrSQ?oc=5",
+      "category": "economy",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T07:18:45.000Z"
+    },
+    {
+      "title": "FX/為替「ドル/円今日の見通し｜日銀が従来の利上げ方針維持なら円安加速か」 外為どっとコム トゥデイ 2026年12月18日号",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZZVF3X2hUNmZ2UXM3NFg3Wm1lcDdfRzktRzZHSU1iVUZCY192d3hQRFNWSm5jLVpSQ0VUaDhRYkliS0VwcHFMcnozOTI1WGRtM1YxR3l2Mm5MWTluS3J6Zlp5QQ?oc=5",
+      "category": "economy",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T23:42:00.000Z"
     },
     {
       "title": "米利上げ継続で、長期金利は低下傾向が続くと予想 ドットコム・バブル期と比較 野村證券・宍戸知暁",
@@ -312,60 +340,32 @@
       "publishedAt": "2026-12-14T07:30:00.000Z"
     },
     {
-      "title": "FX/為替「ドル/円今日の見通し｜163円視野」 外為どっとコム トゥデイ 2026年12月17日号",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZbVNxbnZaUWVBekw0V2NEVkFjZnJDSW8xYnFVaWlCZk9rUXQtbjVCLWVaUjN0eWY5RDMtVlVQSzIwamJwdnFGZkJiVXFCeVY4NUppeEFOc3VpTWtVa0tnTmNXTQ?oc=5",
+      "title": "「物価対応加算」を創設、処遇改善加算の一部は基本報酬に",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBOTU1d1ViTk1KSGJrc1dfb20wY0JFSm5faXlIM29pVDFZU0RFMWFRNTZ3d2hrZjRQRFFPUHdjeEVNQ3ZxOGlVYmhNZlM2eDI0YklSYWJORVpXb2QwUHFNcU0xeWV2Y2x3dVNxZmdHTDRNWWQ2OHAzVzItNHJJcFE?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-16T23:36:00.000Z"
+      "publishedAt": "2026-12-17T15:45:02.000Z"
     },
     {
-      "title": "物価上昇対応のため介護報酬でも【物価対応加算】を新設、処遇改善加算の充実、基準費用額の引き上げも―社保審・介護給付費分科会（1） | GemMed | データが拓く新時代医療",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94WXkzcTdlVTRuc1JxMmZwR1FKSzFLRHlnazFqc0hJekVLV3ZONjhmNkRCLU9yU1VLcnBfUjI3NnV0aXY1Y2h3Uw?oc=5",
+      "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qY3MyZWhEbVNpMEtuTnZDUE5lcWo3TlRjX2dZdW9NUXV5ZDNrbVNQZTFrQ1VlNWJmTUdKekZmYTQ0ME5obkhvbnZ5SXNmZ09FVG96a0dxVWZIaG9UZG9n?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-16T20:29:43.000Z"
+      "publishedAt": "2026-12-17T23:44:08.000Z"
     },
     {
-      "title": "北海道経済対策推進本部について",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvSmpNdlZGbWwtOGVBNGtjQVMwN0k4dm1SWDBWTWNsUEJwUUR3bTRkbV9SMWJVXzNLZnA0VTVJc3VxVzhYbkRwRTRISXlJLU9xUF9iQzNWMGlvMkJFRm1B?oc=5",
+      "title": "日本の｢失われた30年｣よりもお先真っ暗…｢豊かになる前に老いる｣中国を覆い始めた\"長く冷たい冬\"（プレジデントオンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9feExid3FkSENwYXU5VjJFUWh0VHF4RnZ6Z2ptd0UyX19tZGpkZVlGNHJBb0drMXlwVVZMc3BXWHIxQmFBR3hZZ2UyY3FXYXc0eUx6OUpDeHJHM3ZUdzdXOWR3SGxyTFViSWxtZDFBRzJIdEh6QVJMMHRPdHhYWk0?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-11T08:00:00.000Z"
+      "publishedAt": "2026-12-17T21:15:40.000Z"
     },
     {
-      "title": "週刊東洋経済2026年12月19日号",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jMVRYM3h1OGp3OE5OQ1Y1UUliem00VGhxVXBrakJGMW5EWERpSGZLSUlscWdzSlJxa0dpODQtamNzbHJFcnQyR2c1OE45cDBvTWtF?oc=5",
+      "title": "まもなく日本消費者物価指数の発表",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5haS1EQ1RrNmtSNkwxYWRqQVlYSXNzazhMMkcxSE1sWEhxa0tET0NRSDQxZlhFTWo0b3lrQ3l0NVQ5bG9Ka2x5Uw?oc=5",
       "category": "economy",
       "source": "Google News",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
-    },
-    {
-      "title": "「政府の借金に限界と代償」 英経済学者が語るトラスショックの教訓",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DMmp5Zm9CN0piLXpESEc2WmEzZ2toMlNSdUhaeUFLOHU1SGNaUTRzMTNkVF9Ca19US1ZKN2t5MEs1TG1MaDBQLWgyTVBGUi1fOGU3VTJpYjFLR09JRFRrVG8xY1hWZEk?oc=5",
-      "category": "economy",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T22:00:00.000Z"
-    },
-    {
-      "title": "日銀利上げ継続シナリオ「27年央に金利2％」阻むリスクを総点検、警戒すべきAI市場の急変",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16ejFNN3lFSi1Ea3VkcXdyUUh1eFNSWGw5ZkthRHBjVVFNbWJUaGJVMUFoTkdxd01EQkFFVG4yd21Db210TU1VZ1owQUQ?oc=5",
-      "category": "economy",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T19:13:00.000Z"
-    },
-    {
-      "title": "三菱UFJ銀行・PwC・アルテリックスが語るALMの進化 ― 金利ある世界に求められるバランスシート経営と業務改革",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EYUp2aFkxNzhiaklsdU9lTTJKZm51ekdiZE1BX0pyc0VXaUFqMmVFbVY1VElRaGhOQm1LTHFNODZZSjNBVGdISjBB?oc=5",
-      "category": "economy",
-      "source": "Google News",
-      "publishedAt": "2026-12-17T00:03:15.000Z"
-    },
-    {
-      "title": "１６日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56VG5sYWNxVThxZmdfWXB4SXNvMVNGWm0yQlBDSktwUExseG13STk2RWlkcVJXak1wVXE5cnVHOUdiTDVwQVl4cw?oc=5",
-      "category": "economy",
-      "source": "Google News",
-      "publishedAt": "2026-12-16T22:10:50.000Z"
+      "publishedAt": "2026-12-17T23:10:49.000Z"
     },
     {
       "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
